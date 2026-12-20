@@ -23,6 +23,7 @@ Some greedy people make pdf on onedrive watch-only so I made a script to downloa
 2. Press F12 and open the **Console** tab.
 3. In the dropdown at the top-left of the Console (it says `top`), switch to the viewer's iframe. It's usually named something like `WopiFrame`, or has a `sharepoint.com` / `officeapps.live.com` domain.
 4. Use the same context for both scripts. If you switch contexts between steps, `store` won't be found.
+5. In the console, type **'allow pasting'** exactly even the quote so you can paste my code.
 
 ### Step 2: Paste the collector and scroll
 
