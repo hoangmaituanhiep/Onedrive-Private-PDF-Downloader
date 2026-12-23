@@ -109,13 +109,13 @@ Scroll slowly from the first slide to the last, once, top to bottom. Watch the c
 
   const url = URL.createObjectURL(new Blob(parts, { type: 'application/pdf' }));
   const a = document.createElement('a');
-  a.href = url; a.download = 'Tuan14.pdf';
+  a.href = url; a.download = 'PDF.pdf';
   document.body.appendChild(a); a.click(); a.remove();
   console.log(`Done: ${n} pages`);
 })();
 ```
 
-The PDF downloads automatically. Change `Tuan14.pdf` to rename it.
+The PDF downloads automatically. Change `PDF.pdf` to rename it.
 
 ## Troubleshooting
 
